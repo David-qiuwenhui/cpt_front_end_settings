@@ -1,0 +1,25 @@
+{
+  "name": "cpt_front_end_settings",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "i18n:build": "node dist/main.js",
+    "i18n:export": "node dist/main.js --generate-excel",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "lodash-es": "^4.17.21",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/lodash-es": "^4.17.12",
+    "@types/node": "24.10.0",
+    "husky": "^9.1.7",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  }
+}
